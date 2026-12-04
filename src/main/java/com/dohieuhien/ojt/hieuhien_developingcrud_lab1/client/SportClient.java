@@ -27,7 +27,7 @@ public interface SportClient {
         @PostMapping("/hien/sport/elasticsearch/matches/import")
         Map<String, Object> importMatchesToElasticsearch();
 
-        @GetMapping("/hien/sport/elasticsearch/options")
+        @GetMapping("/hien/sport/leagues/options")
         List<Map<String, Object>> leagueOptions();
 
         @GetMapping("/hien/sport/leagues")
